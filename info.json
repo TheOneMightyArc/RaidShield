@@ -1,5 +1,5 @@
 {
-    "author": ["Floof"],
+    "author": ["TheOneMightyArc"],
     "install_msg": "The RaidShield cog has been installed! Use `[p]raidshieldset` to configure the settings.",
     "name": "RaidShield",
     "short": "Automatically quarantines newly created Discord accounts.",
