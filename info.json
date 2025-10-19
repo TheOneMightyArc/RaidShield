@@ -1,0 +1,18 @@
+{
+    "author": ["Floof"],
+    "install_msg": "The RaidShield cog has been installed! Use `[p]raidshieldset` to configure the settings.",
+    "name": "RaidShield",
+    "short": "Automatically quarantines newly created Discord accounts.",
+    "description": "Helps protect against raids by automatically quarantining users whose accounts are newer than a configurable age. When a new account joins, the cog waits for a set delay, saves their roles, removes them, and applies a single quarantine role. An `unquarantine` command is available to restore roles. All settings are configurable per-server.",
+    "tags": [
+        "moderation",
+        "admin",
+        "security",
+        "raid",
+        "automod",
+        "quarantine"
+    ],
+    "requirements": [],
+    "min_bot_version": "3.5.0",
+    "end_user_data_statement": "This cog stores server-specific settings and a list of quarantined users with their original role IDs. This user data is deleted when a user is unquarantined."
+}
